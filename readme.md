@@ -41,7 +41,7 @@
 
 | Slides | Videos |
 |---|---|
-| [Introduction to discrete-time filters](slides/2026/discrete_filters_intro_lect.pdf) | [Introduction to discrete-time filters](https://youtu.be/cj6g_eRNM_Y&list=PLmZlBIcArwhMrUZ_njMmlO_T8gAWHihNS) (13 min)  <br> |
+| [Introduction to discrete-time filters](slides/2026/discrete_filters_intro_lect.pdf) | [Introduction to discrete-time filters](https://youtu.be/cj6g_eRNM_Y&list=PLmZlBIcArwhMrUZ_njMmlO_T8gAWHihNS) (13 min)  <br> [Elementary discrete filters with poles and zeros](https://youtu.be/oq-UWux_IYM&list=PLmZlBIcArwhMrUZ_njMmlO_T8gAWHihNS) (7 min) |
 | [Filter phase characteristics](slides/2026/filter_phase_lect.pdf) | |
 | [Control systems vs signal processing](slides/2026/control_dsp_lect.pdf) | |
 | [Finite impulse response (FIR) filter design](slides/2026/filter_fir_lect.pdf) | |
